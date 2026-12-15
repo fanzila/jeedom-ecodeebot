@@ -1,1 +1,6 @@
-Require all denied
+<FilesMatch "\.(png|jpg|jpeg|gif|svg)$">
+  Require all granted
+</FilesMatch>
+<FilesMatch "\.(php|json)$">
+  Require all denied
+</FilesMatch>
