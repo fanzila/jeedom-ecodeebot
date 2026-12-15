@@ -1,0 +1,36 @@
+{
+  "id": "ecodeebot",
+  "name": "Eco Deebot",
+  "pluginVersion": "0.1",
+  "description": {
+    "fr_FR": "Pilotez vos robots aspirateurs Ecovacs Deebot (OZMO, T8, T9, N8, X1…) via le cloud Ecovacs : nettoyage, pause, retour base, vidage, batterie, état et erreurs. Compatible avec la nouvelle connexion Ecovacs (vérification par code e-mail).",
+    "en_US": "Control your Ecovacs Deebot vacuum robots (OZMO, T8, T9, N8, X1…) through the Ecovacs cloud: clean, pause, return to dock, empty station, battery, state and errors. Supports the new Ecovacs login (e-mail code verification)."
+  },
+  "licence": "AGPL",
+  "author": "Pierre Doleans",
+  "require": "4.4",
+  "category": "devicecommunication",
+  "hasDependency": true,
+  "maxDependancyInstallTime": 15,
+  "hasOwnDeamon": false,
+  "language": [
+    "fr_FR"
+  ],
+  "compatibility": [
+    "smart",
+    "luna",
+    "atlas",
+    "rpi",
+    "docker",
+    "diy"
+  ],
+  "documentation": "https://github.com/fanzila/jeedom-ecodeebot/blob/main/docs/#language#/index.md",
+  "changelog": "https://github.com/fanzila/jeedom-ecodeebot/blob/main/docs/#language#/changelog.md",
+  "issue": "https://github.com/fanzila/jeedom-ecodeebot/issues",
+  "os": {
+    "min": 11,
+    "max": 12.99
+  },
+  "documentation_beta": "https://github.com/fanzila/jeedom-ecodeebot/blob/beta/docs/#language#/index.md",
+  "changelog_beta": "https://github.com/fanzila/jeedom-ecodeebot/blob/beta/docs/#language#/changelog.md"
+}

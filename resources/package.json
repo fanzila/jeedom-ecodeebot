@@ -1,0 +1,9 @@
+{
+  "name": "ecodeebot-resources",
+  "private": true,
+  "description": "Node bridge of the Jeedom plugin ecodeebot",
+  "dependencies": {
+    "ecovacs-deebot": "https://codeload.github.com/schreeedi/ecovacs-deebot.js/tar.gz/dc00e93"
+  },
+  "engines": { "node": ">=20" }
+}
